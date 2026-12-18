@@ -94,5 +94,11 @@
         "Sub_Title": "Prometheus + Alertmanager + n8n Setup",
         "File_Loc": "/data/files/prometheus_alertmanager_n8nwebhook.md",
         "Contributor_Email": ["prax78@gmail.com"] 
+    },
+    {
+        "Title": "Coding Round Cheat Sheet -Math Pattern",
+        "Sub_Title": "Coding Round Cheat Sheet -Math Pattern",
+        "File_Loc": "/data/files/python-coordinate-index-math-cheatsheet-v2.md",
+        "Contributor_Email": ["prax78@gmail.com"] 
     }
 ]
