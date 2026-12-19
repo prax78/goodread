@@ -1,4 +1,4 @@
-Here is an upgraded **v3** designed so someone staring at a blank editor can immediately build a mental model, spot the trigger in the prompt, and *then* grab the Python template—ready to drop straight into your repo.
+
 
 ---
 
